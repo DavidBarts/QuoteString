@@ -15,7 +15,7 @@ Golang has the ``%q`` format sequence. Python has the ``repr`` built in and
 the ``!r`` format modifier. C# has… nothing analogous, so far as I have been
 able to find. This package solves that deficiency. It is super-simple, yet I
 find myself using it frequently, so figured others might find it useful as
-well.
+well. Hopefully it will lead to better error messages.
 
 Why This is Needed
 ==================
