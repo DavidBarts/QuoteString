@@ -67,6 +67,6 @@ Design Philosophy
 #. Be completely unambiguous. Carriage return, newline, and tab all have
    a place in printable text files. They can also result in confusing or
    ambiguous output. Any spacing character other than the standard space
-   character, Unicode code point U+0020, is printed in escaped form.
+   character, Unicode code point U+0020, will be escaped.
 #. Be robust. Control character, unassigned, and private-use code points
-   will always be printed in escaped form.
+   will always be escaped.
