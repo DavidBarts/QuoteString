@@ -24,7 +24,7 @@ Suppose you cannot open a file, and you want to print an error message
 to this effect. To avoid ambiguity, you want to print the name of the file
 you cannot open. So you do something like::
     
-    Console.Error.Writeline($"ERROR: unable to open {fileName}");
+    Console.Error.WriteLine($"ERROR: unable to open {fileName}");
     
 Then suppose you accidentally set something to an empty string in the config
 file, and that empty string gets passed to ``File.Open``. Your error message
@@ -54,7 +54,7 @@ What This Does
 It simply defines an single extension method, ``Quote``, on the ``System.String``
 type. Use it thus::
     
-    Console.Error.Writeline($"ERROR: unable to open {fileName.Quote()}");
+    Console.Error.WriteLine($"ERROR: unable to open {fileName.Quote()}");
 
 Design Philosophy
 =================
